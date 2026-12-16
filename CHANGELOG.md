@@ -255,6 +255,10 @@ The format is based on Keep a Changelog and the project follows Semantic Version
 - Confirm installed Battery protection before a page first queries the API, and clear
   stale integrity evidence after the protection recovers.
 
+## [0.9.3.36] - 2026-12-16
+
+- Refreshed extension metadata (hardware profiles, Chrome versions, locale data) from upstream sources to keep spoofed fingerprints current.
+
 ## [0.9.3.35] - 2026-12-13
 
 - Refreshed extension metadata (hardware profiles, Chrome versions, locale data) from upstream sources to keep spoofed fingerprints current.
